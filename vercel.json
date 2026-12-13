@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/docs/:path*", "destination": "https://palsonworld.org/wp-content/uploads/2026/06/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
